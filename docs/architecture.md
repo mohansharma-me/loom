@@ -567,7 +567,7 @@ End-to-end tests that validate the full stack against a real MLX inference engin
 
 ```bash
 # 1. Install MLX dependencies (Apple Silicon Mac required)
-pip3 install mlx-lm>=0.20.0 huggingface-hub psutil
+pip3 install "mlx-lm>=0.20.0" huggingface-hub psutil
 
 # 2. Download test model (~400MB, cached for subsequent runs)
 huggingface-cli download mlx-community/Qwen2.5-0.5B-Instruct-4bit

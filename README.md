@@ -129,7 +129,7 @@ Choose your backend based on your hardware. Edit `config/loom.json`:
 **MLX — Apple Silicon (macOS M1/M2/M3/M4)**
 
 ```bash
-pip3 install mlx-lm>=0.20.0 huggingface-hub psutil
+pip3 install "mlx-lm>=0.20.0" huggingface-hub psutil
 huggingface-cli download mlx-community/Qwen2.5-0.5B-Instruct-4bit
 ```
 
@@ -223,7 +223,7 @@ Recovery is automatic. The supervisor detects the crash via Port monitoring, res
 
 | Backend | Platform | Install | Config `"backend"` |
 |---------|----------|---------|-------------------|
-| **MLX** | macOS Apple Silicon | `pip3 install mlx-lm>=0.20.0 psutil` | `"mlx"` |
+| **MLX** | macOS Apple Silicon | `pip3 install "mlx-lm>=0.20.0" psutil` | `"mlx"` |
 | **vLLM** | Linux (NVIDIA/AMD/CPU) | `pip install "vllm>=0.18.0"` | `"vllm"` |
 | **Mock** | Any (testing) | None | `"mock"` |
 
